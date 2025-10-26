@@ -20,7 +20,7 @@ const Weather = () => {
       const res = await fetch(weatherAPI);
       const data = await res.json();
 
-      if ((data.cod === 200)) {
+      if (data.cod === 200) {
         setData(data);
       } else {
         alert("City Not Found");
@@ -86,10 +86,16 @@ const Weather = () => {
                 <p>Feels Like: {weatherAPIData.main.feels_like.toFixed(1)}°C</p>
               </div>
             </div>
-            <p id="author">Created by : <a href="https://github.com/sharma11122" >Abhi SHarma</a></p>
+            <p id="author">
+              Created by :{" "}
+              <a href="https://github.com/sharma11122">Abhi SHarma</a>
+            </p>
           </>
         ) : (
-          <p id="msg">Type a city name and press Search</p>
+          <div className="empty_card">
+            <p>Enter a city to see the weather 🌤️</p>
+            <p>☁️ Your weather will appear here</p>
+          </div>
         )}
       </div>
     </div>
