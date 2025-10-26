@@ -1,0 +1,161 @@
+
+*{
+    color: #000;
+}
+
+/* ✅ Title */
+h1 {
+  font-weight: 500;
+  font-size: clamp(18px, 3vw, 26px);
+  text-align: center;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+/* ✅ Card (glassmorphism style) */
+.card {
+  width: 90%;
+  max-width: 400px;
+  min-height: 70vh;
+  background: linear-gradient(to right , rgb(210, 207, 207), rgb(163, 205, 222));
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  margin: 20px auto;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+}
+
+/* ✅ Search Input */
+.search_input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.search_input input {
+  width: 75%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.search_input button {
+  padding: 10px 14px;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  border-radius: 8px;
+  transition: all 0.2s ease-in;
+}
+
+.search_input button:hover {
+  transform: scale(1.05);
+  background: #f1f1f1;
+}
+
+/* ✅ Weather image */
+.weather_img img {
+  width: 100px;
+  height: 100px;
+}
+
+/* ✅ Weather description */
+.weather_desc {
+  margin: 10px 0 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.weather_desc h2 {
+  font-size: 28px;
+  font-weight: 700;
+  
+}
+
+.weather_desc p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.weather_desc h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ✅ Weather details */
+.weather_status {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: #fff;
+  font-size: 14px;
+  gap: 20px;
+}
+
+.weather_status div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ✅ Footer */
+#author {
+  font-size: 14px;
+  margin-top: 15px;
+  opacity: 0.9;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .search_input input {
+    width: 70%;
+    padding: 8px;
+  }
+
+  .weather_status {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .weather_desc h2 {
+    font-size: 24px;
+  }
+
+  .weather_desc h3 {
+    font-size: 16px;
+  }
+
+  .search_input input {
+    width: 65%;
+  }
+
+  .search_input button {
+    padding: 8px 12px;
+  }
+}
